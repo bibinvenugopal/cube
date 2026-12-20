@@ -55,6 +55,8 @@ Where the menu offers **Personal Parent control**, the last two reasons don't gr
 
 The menu's last entry, **Personal Parent control**, adds a [parent control of the viewer's own](/docs/explore-analyze/dashboards/widgets/parent-controls#viewer-parent-controls), one only they see. A selected **Configure parent** cell appears in the widget where the parent control will land, after the viewer's other parent controls and before the controls they added, and the settings sidebar that [**Edit control**](/docs/explore-analyze/dashboards/widgets/parent-controls#using-viewer-parent-controls) opens for a viewer's parent control opens on the new one, titled **Parent**, with one preset, **Default**. **Add control** is greyed out while the sidebar is open. **Save** stores the parent control for that viewer, and its cell takes the place of **Configure parent**; it is still there after a reload. **Cancel** stores nothing and removes the cell. If the save fails, the toast *Couldn't save your preset* appears, and the settings stay open with the changes in them.
 
+{/* TODO: screenshot — the Add control menu on Filter, Time granularity and Personal Parent control, and the selected Configure parent cell with the settings sidebar open on the new parent control */}
+
 **Personal Parent control** stays available when every allowed field already has a control. It is greyed out, with its reason under it, while it can't be used:
 
 | Reason | When |
@@ -70,18 +72,7 @@ The widget offers it only on a published dashboard, never on an embedded one, an
 
 A viewer who can edit the dashboard's [workbook][ref-workbooks] — one the dashboard header shows **Edit** to — also sees **Publish for all viewers** after the add button, once they have added at least one control or have a [parent control of their own](/docs/explore-analyze/dashboards/widgets/parent-controls#viewer-parent-controls). It turns the controls they tried out on the published dashboard, and their own presets, into controls of the dashboard itself. It shows after their parent controls in a widget that lets viewers add no control type too, and in the strip a dashboard without a Dynamic controls widget shows [at its top](/docs/explore-analyze/dashboards/widgets/parent-controls#where-viewer-parent-controls-appear), with no add button. A viewer who can only view the dashboard never sees it, and neither does a download, a print, or a dashboard delivery or alert.
 
-<Frame>
-  <img
-    className="block dark:hidden"
-    src="https://static.cube.dev/docs/explore-analyze/dashboards/widgets/controls/dynamic-controls-promote-light.png"
-    alt="Dynamic controls widget on a published dashboard with an added Status filter and Time granularity switcher, the Add control button and the Promote to dashboard button"
-  />
-  <img
-    className="hidden dark:block"
-    src="https://static.cube.dev/docs/explore-analyze/dashboards/widgets/controls/dynamic-controls-promote-dark.png"
-    alt="Dynamic controls widget on a published dashboard with an added Status filter and Time granularity switcher, the Add control button and the Promote to dashboard button"
-  />
-</Frame>
+{/* TODO: screenshot — Dynamic controls widget on a published dashboard with the viewer's parent control My preset, Add control and Publish for all viewers */}
 
 Pressing it places every control the viewer added, and each of their parent controls, into the dashboard's draft, and opens the dashboard builder on that draft:
 
