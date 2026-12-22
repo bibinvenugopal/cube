@@ -27,6 +27,11 @@ is written when you save the cube (see [Join cubes](#join-cubes)). To save, your
 needs the **Edit data model** or **Edit data model on dev branches**
 [permission][ref-custom-roles-actions].
 
+If a change breaks the data model, **Errors** next to the page title turns red, and
+its pane under the header lists the compile errors. In development mode, **Logs**
+next to it shows the build and deployment logs of your development environment. Both
+work as in the IDE (see [Find compile errors and logs][ref-ide-errors]).
+
 Saving needs [development mode][ref-dev-mode], and your first save enters it for
 you, on the branch you have open. The deploy branch takes no direct changes by
 default, so there Visual Model first creates a shared branch named after you, such as
@@ -42,10 +47,10 @@ In development mode, **Save all** shows at the right of the tab bar, the bar wit
 **Views** and **Cubes** tabs. It's for edits you make in the IDE: your saves in Visual
 Model don't need it.
 
-{/* TODO: screenshot — Visual Model in development mode with Changes in the top bar, and Save all and the ⋮ menu at the right of the tab bar */}
+{/* TODO: screenshot — Visual Model in development mode with the Logs and Errors toggles next to the title, Changes in the top bar, and Save all and the ⋮ menu at the right of the tab bar */}
 
-To check a change, click **Explore** next to the page title. It opens the [Explore
-dialog][ref-explore-dialog], where you can query the data model you're editing.
+To check a change, click **Explore** in the sidebar and query the data model you're
+editing.
 
 ## Find your way around the canvas
 
@@ -345,7 +350,7 @@ your personal development branch to the branch you're working on. Confirm with
 [ref-dev-mode-enter]: /docs/data-modeling/dev-mode#enter-and-exit-development-mode
 [ref-dev-mode-ship]: /docs/data-modeling/dev-mode#merge-or-create-a-pull-request
 [ref-custom-roles-actions]: /admin/users-and-permissions/custom-roles#deployment-permissions
-[ref-explore-dialog]: /docs/explore-analyze/explore#the-explore-dialog
+[ref-ide-errors]: /docs/data-modeling/data-model-ide#find-compile-errors-and-logs
 [ref-cubes]: /reference/data-modeling/cube
 [ref-joins]: /reference/data-modeling/joins
 [ref-relationship]: /reference/data-modeling/joins#relationship

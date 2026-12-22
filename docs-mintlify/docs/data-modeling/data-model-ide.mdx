@@ -43,41 +43,52 @@ Click a file to open it in a tab of the editor.
 
 ## Find compile errors and logs
 
-Cube compiles the data model after you save. The panel under the editor shows why it
-doesn't compile, and what your [development environment][ref-dev-mode] logs:
+Cube compiles the data model after you save. To see why it doesn't compile, or what
+your [development environment][ref-dev-mode] logs, use the two toggles after
+**Integrations** in the IDE header:
 
-- **Compile errors** lists the errors of the last compilation. The panel opens on this
-  tab when an error appears. Click the copy button to copy the errors, e.g., into an
-  issue or a chat.
-- **Logs** shows the logs of your development environment, in development mode only.
+- **Errors** shows the errors of the last compilation, or **No errors**. It turns red
+  while the model has errors. To copy the errors, e.g., into an issue or a chat, click
+  the copy button at the top right of the pane.
+- **Logs** shows the build and deployment logs of your development environment, so
+  it's there only in development mode.
 
-Use the arrow on the right of the panel to collapse or expand it.
+Click a toggle to open its pane under the header, above the editor, and click it again
+to close it. One pane is open at a time: clicking the other toggle switches to it. To
+resize the pane, drag its bottom edge. Cube remembers the open pane and its height for
+each deployment.
 
-{/* TODO: screenshot — IDE in development mode with the bottom panel open on the Compile errors tab, showing an error and the copy button */}
+When a compile error appears, the **Errors** pane opens by itself, unless you closed
+it. A pane that opened by itself closes once the model compiles again.
 
-## Query and sync the model from the header {#ide-header}
+On a narrow window, the toggles show only their icons. [Visual Model][ref-visual-model]
+has the same toggles next to its title.
+
+{/* TODO: screenshot — IDE in development mode with the Logs and Errors toggles after Integrations in the header, and the Errors pane open above the editor, showing a compile error and the copy button */}
+
+## Sync the model and chat with the agent from the header {#ide-header}
 
 The IDE header has the tools that use the data model you're working on:
 
-- **Explore** opens the [Explore dialog][ref-explore-dialog], so you can query the
-  model as you change it without leaving the IDE.
 - **Integrations** syncs the model with other tools: **dbt** ([**Pull**][ref-dbt-pull]
   and [**Push**][ref-dbt-push]), [**Snowflake semantic views**][ref-snowflake] (**Pull**
   and **Push**), [**Semantic Layer Sync**][ref-sls] and [**Apache Ossie**][ref-ossie]
   (**Import** and **Export**). dbt, Snowflake semantic views and Ossie **Import** work
   only in development mode. Snowflake semantic views appear only when the deployment has
   a Snowflake data source.
+- **Logs** and **Errors** open the panes with your development environment's logs and
+  the compile errors (see [Find compile errors and logs](#find-compile-errors-and-logs)).
 - **Reconcile agent configs (N)** appears when the data model has agent configs that
   haven't been imported yet. Click it to import them on the **Agents** page. See
   [Reconciliation][ref-reconcile].
 - The chat button shows or hides the chat with the Semantic Model Agent. See
   [AI-assisted development][ref-model-agent].
 
-To query as a given end user, apply a [security context][ref-security-context] with the
-padlock in the top bar, the bar with the branch picker. Explore and the agent then run
-their queries under it.
+To have the agent query as a given end user, apply a
+[security context][ref-security-context] with the padlock in the top bar, the bar with
+the branch picker. The agent then runs its queries under it.
 
-{/* TODO: screenshot — IDE header with the Integrations menu open, the Explore button, the chat button, and the padlock in the top bar */}
+{/* TODO: screenshot — IDE header with the Integrations menu open, the Logs and Errors toggles, the chat button, and the padlock in the top bar */}
 
 ## Review the agent's edits
 
@@ -263,7 +274,6 @@ result in the [**Changes** view](#reviewing-changes):
 [ref-dev-mode-enter]: /docs/data-modeling/dev-mode#enter-and-exit-development-mode
 [ref-dev-mode-pr]: /docs/data-modeling/dev-mode#merge-or-create-a-pull-request
 [ref-jinja-preview]: /docs/data-modeling/dynamic/jinja#previewing-yaml
-[ref-explore-dialog]: /docs/explore-analyze/explore#the-explore-dialog
 [ref-dbt-pull]: /docs/integrations/dbt#run-a-pull-manually
 [ref-dbt-push]: /docs/integrations/dbt/push
 [ref-snowflake]: /docs/integrations/snowflake-semantic-views
